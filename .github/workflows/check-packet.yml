@@ -1,0 +1,31 @@
+# Example workflow: gate a grounded packet artifact.
+# Copy into a consumer repo and point PACKET_PATH at your ask output.
+name: check-packet
+
+on:
+  workflow_dispatch:
+    inputs:
+      packet_path:
+        description: Path to GroundPacket JSON
+        required: true
+        default: packet.json
+      strict:
+        description: Require citation locators
+        type: boolean
+        default: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.13"
+      - name: Install grok-ground
+        run: npm install grok-ground@0.1.0
+      - name: Run check
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.strict }}" = "true" ]; then EXTRA="--strict"; fi
+          npx grok-ground check "${{ inputs.packet_path }}" $EXTRA

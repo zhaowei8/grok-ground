@@ -1,0 +1,63 @@
+{
+  "name": "grok-ground",
+  "version": "0.1.0",
+  "description": "Ground Grok answers in citations \u2014 every factual claim must bind to a source, or CI fails.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "grok-ground": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/postbuild.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build && npm test",
+    "example:check-pass": "node dist/cli.js check examples/pass/packet.json",
+    "example:check-fail": "node dist/cli.js check examples/fail/packet.json"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "citations",
+    "grounding",
+    "llm",
+    "cli",
+    "structured-output"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/grok-ground/grok-ground.git"
+  },
+  "bugs": {
+    "url": "https://github.com/grok-ground/grok-ground/issues"
+  },
+  "homepage": "https://github.com/grok-ground/grok-ground#readme",
+  "dependencies": {
+    "@grok/sdk": "0.2.13"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.10",
+    "typescript": "5.8.2",
+    "vitest": "3.0.9"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}

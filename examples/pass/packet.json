@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "question": "What Node version does the Grok TypeScript SDK require, and how are inline citations represented?",
+  "answer": "The official TypeScript SDK (@grok/sdk) requires Node.js 22.13 or later. Inline citations appear as markdown-style links, with structured url_citation annotations that include url, title, start_index, and end_index.",
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "The Grok TypeScript SDK requires Node.js 22.13 or later.",
+      "citationIds": ["sdk-docs"]
+    },
+    {
+      "id": "claim-2",
+      "text": "Inline citation metadata uses annotation type url_citation with url, title, start_index, and end_index.",
+      "citationIds": ["citations-docs"]
+    }
+  ],
+  "citations": [
+    {
+      "id": "sdk-docs",
+      "url": "https://docs.grok.com/developers/sdk/typescript",
+      "sourceId": "sdk-docs",
+      "quote": "Requirements: Node.js 22.13 or later.",
+      "locator": "Requirements",
+      "origin": "provided_source"
+    },
+    {
+      "id": "citations-docs",
+      "url": "https://docs.grok.com/developers/tools/citations",
+      "sourceId": "citations-docs",
+      "quote": "structured metadata is available on the response object with precise positional information",
+      "locator": "Inline citations",
+      "origin": "provided_source"
+    }
+  ],
+  "uncoveredClaims": [],
+  "model": "fixture",
+  "timestamp": "2026-12-07T00:00:00.000Z",
+  "sources": [
+    {
+      "id": "sdk-docs",
+      "title": "Grok TypeScript SDK",
+      "url": "https://docs.grok.com/developers/sdk/typescript",
+      "text": "Use Grok from TypeScript with @grok/sdk, the official typed ESM client. Requirements: Node.js 22.13 or later."
+    },
+    {
+      "id": "citations-docs",
+      "title": "Citations",
+      "url": "https://docs.grok.com/developers/tools/citations",
+      "text": "Structured metadata appears on output_text annotations as type url_citation with url, title, start_index, and end_index."
+    }
+  ],
+  "meta": {
+    "webSearch": false
+  }
+}

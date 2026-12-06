@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sdk-docs",
+    "title": "Grok TypeScript SDK",
+    "url": "https://docs.grok.com/developers/sdk/typescript",
+    "text": "Use Grok from TypeScript with @grok/sdk, the official typed ESM client. Requirements: Node.js 22.13 or later. The client reads XAI_API_KEY or GROK_API_KEY automatically (XAI_API_KEY takes precedence). Create a client with new Grok() and call client.responses.create({ model: 'grok-4.7', input: '...' }). Every release is also published as @xai-official/sdk."
+  },
+  {
+    "id": "citations-docs",
+    "title": "Citations",
+    "url": "https://docs.grok.com/developers/tools/citations",
+    "text": "The Responses API returns inline citations by default as markdown-style links. Structured metadata appears on output_text annotations as type url_citation with url, title, start_index, and end_index. Pass include: ['no_inline_citations'] to disable inline citation markdown."
+  }
+]

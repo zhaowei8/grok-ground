@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "question": "What Node version does the Grok TypeScript SDK require?",
+  "answer": "It requires Node.js 22.13 or later, and also secretly needs Python 3.12.",
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "The Grok TypeScript SDK requires Node.js 22.13 or later.",
+      "citationIds": ["sdk-docs"]
+    },
+    {
+      "id": "claim-2",
+      "text": "The SDK secretly requires Python 3.12.",
+      "citationIds": []
+    },
+    {
+      "id": "claim-3",
+      "text": "Inline citations are disabled by default on the Responses API.",
+      "citationIds": ["missing-cite"]
+    }
+  ],
+  "citations": [
+    {
+      "id": "sdk-docs",
+      "url": "https://docs.grok.com/developers/sdk/typescript",
+      "sourceId": "sdk-docs",
+      "quote": "Requirements: Node.js 22.13 or later.",
+      "locator": "Requirements",
+      "origin": "provided_source"
+    },
+    {
+      "id": "weak",
+      "quote": "ok",
+      "origin": "model"
+    }
+  ],
+  "uncoveredClaims": [],
+  "model": "fixture",
+  "timestamp": "2026-12-07T00:00:00.000Z"
+}
