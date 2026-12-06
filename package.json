@@ -43,12 +43,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/grok-ground/grok-ground.git"
+    "url": "git+https://github.com/zhaowei8/grok-ground.git"
   },
   "bugs": {
-    "url": "https://github.com/grok-ground/grok-ground/issues"
+    "url": "https://github.com/zhaowei8/grok-ground/issues"
   },
-  "homepage": "https://github.com/grok-ground/grok-ground#readme",
+  "homepage": "https://github.com/zhaowei8/grok-ground#readme",
   "dependencies": {
     "@grok/sdk": "0.2.13"
   },
